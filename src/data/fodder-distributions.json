@@ -1,0 +1,51 @@
+[
+  {
+    "id": "FDS-001",
+    "campId": "CMP-01",
+    "farmerId": "FRM-01",
+    "date": "2026-12-01",
+    "fodderType": "DRY_FODDER",
+    "entitledKg": 35,
+    "issuedKg": 35,
+    "actualReceivedKg": 22,
+    "confirmationStatus": "PARTIALLY_RECEIVED",
+    "disputeNote": "Farmer reported 22 kg received instead of 35 kg; moisture in bottom bundle.",
+    "linkedGrievanceId": "GRV-2026-001",
+    "issuedBy": "Sanjay Kulkarni (Demo)"
+  },
+  {
+    "id": "FDS-002",
+    "campId": "CMP-02",
+    "farmerId": "FRM-02",
+    "date": "2026-12-01",
+    "fodderType": "DRY_FODDER",
+    "entitledKg": 30,
+    "issuedKg": 30,
+    "actualReceivedKg": 30,
+    "confirmationStatus": "FULLY_RECEIVED",
+    "issuedBy": "Mahesh Kale (Demo)"
+  },
+  {
+    "id": "FDS-003",
+    "campId": "CMP-03",
+    "farmerId": "FRM-03",
+    "date": "2026-12-01",
+    "fodderType": "DRY_FODDER",
+    "entitledKg": 30,
+    "issuedKg": 30,
+    "confirmationStatus": "PENDING_CONFIRMATION",
+    "issuedBy": "Nitin Suryawanshi (Demo)"
+  },
+  {
+    "id": "FDS-004",
+    "campId": "CMP-04",
+    "farmerId": "FRM-04",
+    "date": "2026-12-01",
+    "fodderType": "DRY_FODDER",
+    "entitledKg": 20,
+    "issuedKg": 20,
+    "actualReceivedKg": 20,
+    "confirmationStatus": "FULLY_RECEIVED",
+    "issuedBy": "Dinesh Thakare (Demo)"
+  }
+]

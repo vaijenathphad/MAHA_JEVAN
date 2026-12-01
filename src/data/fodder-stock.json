@@ -1,0 +1,67 @@
+[
+  {
+    "id": "STK-01",
+    "campId": "CMP-01",
+    "fodderType": "DRY_FODDER",
+    "unit": "KG",
+    "availableKg": 1100,
+    "reservedKg": 200,
+    "issuedKg": 8400,
+    "spoiledKg": 45,
+    "transferredKg": 0,
+    "dailyConsumptionEstKg": 520,
+    "lastUpdated": "2026-12-01T08:30:00Z"
+  },
+  {
+    "id": "STK-02",
+    "campId": "CMP-01",
+    "fodderType": "GREEN_FODDER",
+    "unit": "KG",
+    "availableKg": 420,
+    "reservedKg": 80,
+    "issuedKg": 2100,
+    "spoiledKg": 15,
+    "transferredKg": 0,
+    "dailyConsumptionEstKg": 210,
+    "lastUpdated": "2026-12-01T08:30:00Z"
+  },
+  {
+    "id": "STK-03",
+    "campId": "CMP-02",
+    "fodderType": "DRY_FODDER",
+    "unit": "KG",
+    "availableKg": 5400,
+    "reservedKg": 300,
+    "issuedKg": 6200,
+    "spoiledKg": 20,
+    "transferredKg": 500,
+    "dailyConsumptionEstKg": 480,
+    "lastUpdated": "2026-12-01T07:45:00Z"
+  },
+  {
+    "id": "STK-04",
+    "campId": "CMP-03",
+    "fodderType": "DRY_FODDER",
+    "unit": "KG",
+    "availableKg": 7200,
+    "reservedKg": 400,
+    "issuedKg": 9800,
+    "spoiledKg": 60,
+    "transferredKg": 0,
+    "dailyConsumptionEstKg": 820,
+    "lastUpdated": "2026-12-01T08:00:00Z"
+  },
+  {
+    "id": "STK-05",
+    "campId": "CMP-04",
+    "fodderType": "DRY_FODDER",
+    "unit": "KG",
+    "availableKg": 4800,
+    "reservedKg": 250,
+    "issuedKg": 4100,
+    "spoiledKg": 10,
+    "transferredKg": 0,
+    "dailyConsumptionEstKg": 450,
+    "lastUpdated": "2026-12-01T08:15:00Z"
+  }
+]

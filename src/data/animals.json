@@ -1,0 +1,188 @@
+[
+  {
+    "id": "ANM-01",
+    "tagNumber": "990011223301",
+    "farmerId": "FRM-01",
+    "campId": "CMP-01",
+    "species": "COW",
+    "breed": "Deoni",
+    "ageYears": 5,
+    "sex": "F",
+    "weightKg": 380,
+    "category": "LARGE_ANIMAL",
+    "status": "ADMITTED",
+    "admissionDate": "2026-10-15",
+    "vetRecords": [
+      {
+        "id": "VET-01",
+        "date": "2026-11-20",
+        "vetName": "Dr. Snehal More (Demo)",
+        "type": "EXAMINATION",
+        "findings": "Mild dehydration observed; vitals stable.",
+        "treatmentNote": "Electrolyte supplement and mineral mixture advised."
+      }
+    ]
+  },
+  {
+    "id": "ANM-02",
+    "tagNumber": "990011223302",
+    "farmerId": "FRM-01",
+    "campId": "CMP-01",
+    "species": "BUFFALO",
+    "breed": "Marathwadi",
+    "ageYears": 6,
+    "sex": "F",
+    "weightKg": 460,
+    "category": "LARGE_ANIMAL",
+    "status": "ADMITTED",
+    "admissionDate": "2026-10-15",
+    "vetRecords": [
+      {
+        "id": "VET-02",
+        "date": "2026-11-10",
+        "vetName": "Dr. Snehal More (Demo)",
+        "type": "VACCINATION",
+        "findings": "FMD booster due.",
+        "treatmentNote": "FMD demo vaccination recorded."
+      }
+    ]
+  },
+  {
+    "id": "ANM-03",
+    "tagNumber": "990011223303",
+    "farmerId": "FRM-01",
+    "campId": "CMP-01",
+    "species": "CALF",
+    "breed": "Deoni Cross",
+    "ageYears": 1,
+    "sex": "M",
+    "weightKg": 110,
+    "category": "SMALL_CALF",
+    "status": "ADMITTED",
+    "admissionDate": "2026-10-15",
+    "vetRecords": []
+  },
+  {
+    "id": "ANM-04",
+    "tagNumber": "990011223304",
+    "farmerId": "FRM-02",
+    "campId": "CMP-02",
+    "species": "COW",
+    "breed": "Red Kandhari",
+    "ageYears": 4,
+    "sex": "F",
+    "weightKg": 350,
+    "category": "LARGE_ANIMAL",
+    "status": "ADMITTED",
+    "admissionDate": "2026-10-20",
+    "vetRecords": []
+  },
+  {
+    "id": "ANM-05",
+    "tagNumber": "990011223305",
+    "farmerId": "FRM-02",
+    "campId": "CMP-02",
+    "species": "BULLOCK",
+    "breed": "Khillari",
+    "ageYears": 7,
+    "sex": "M",
+    "weightKg": 490,
+    "category": "LARGE_ANIMAL",
+    "status": "ISOLATION",
+    "admissionDate": "2026-10-20",
+    "welfareAlert": "Hoof injury under veterinary observation",
+    "vetRecords": [
+      {
+        "id": "VET-03",
+        "date": "2026-11-28",
+        "vetName": "Dr. Snehal More (Demo)",
+        "type": "TREATMENT",
+        "findings": "Localized hoof abrasion on left hind limb.",
+        "treatmentNote": "Antiseptic dressing and 5-day isolation rest."
+      }
+    ]
+  },
+  {
+    "id": "ANM-06",
+    "tagNumber": "990011223306",
+    "farmerId": "FRM-03",
+    "campId": "CMP-03",
+    "species": "COW",
+    "breed": "Gir",
+    "ageYears": 5,
+    "sex": "F",
+    "weightKg": 400,
+    "category": "LARGE_ANIMAL",
+    "status": "ADMITTED",
+    "admissionDate": "2026-10-22",
+    "vetRecords": []
+  },
+  {
+    "id": "ANM-07",
+    "tagNumber": "990011223307",
+    "farmerId": "FRM-03",
+    "campId": "CMP-03",
+    "species": "BUFFALO",
+    "breed": "Murrah",
+    "ageYears": 6,
+    "sex": "F",
+    "weightKg": 480,
+    "category": "LARGE_ANIMAL",
+    "status": "ADMITTED",
+    "admissionDate": "2026-10-22",
+    "vetRecords": []
+  },
+  {
+    "id": "ANM-08",
+    "tagNumber": "990011223308",
+    "farmerId": "FRM-04",
+    "campId": "CMP-04",
+    "species": "COW",
+    "breed": "Gaolao",
+    "ageYears": 4,
+    "sex": "F",
+    "weightKg": 365,
+    "category": "LARGE_ANIMAL",
+    "status": "ADMITTED",
+    "admissionDate": "2026-11-02",
+    "vetRecords": [
+      {
+        "id": "VET-04",
+        "date": "2026-11-18",
+        "vetName": "Dr. Amol Raut (Demo)",
+        "type": "HEALTH_CERTIFICATE",
+        "findings": "Fit for camp stay; normal appetite.",
+        "treatmentNote": "Demo Health Certificate #HC-DEMO-08 issued."
+      }
+    ]
+  },
+  {
+    "id": "ANM-09",
+    "tagNumber": "990011223309",
+    "farmerId": "FRM-04",
+    "campId": "CMP-04",
+    "species": "CALF",
+    "breed": "Gaolao",
+    "ageYears": 1,
+    "sex": "F",
+    "weightKg": 95,
+    "category": "SMALL_CALF",
+    "status": "ADMITTED",
+    "admissionDate": "2026-11-02",
+    "vetRecords": []
+  },
+  {
+    "id": "ANM-10",
+    "tagNumber": "990011223310",
+    "farmerId": "FRM-05",
+    "campId": "CMP-04",
+    "species": "COW",
+    "breed": "Sahiwal Cross",
+    "ageYears": 5,
+    "sex": "F",
+    "weightKg": 390,
+    "category": "LARGE_ANIMAL",
+    "status": "PENDING_ADMISSION",
+    "vetRecords": []
+  }
+]

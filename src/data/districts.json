@@ -1,0 +1,22 @@
+[
+  {
+    "id": "DIST-01",
+    "name": "Dharashiv-Demo",
+    "marathiName": "धाराशिव-डेमो",
+    "division": "Marathwada Division (Demo)",
+    "droughtSeverity": "SEVERE",
+    "activeCampsTarget": 4,
+    "latPct": 58,
+    "lngPct": 48
+  },
+  {
+    "id": "DIST-02",
+    "name": "Amravati-Demo",
+    "marathiName": "अमरावती-डेमो",
+    "division": "Amravati Division (Demo)",
+    "droughtSeverity": "MODERATE",
+    "activeCampsTarget": 3,
+    "latPct": 28,
+    "lngPct": 68
+  }
+]

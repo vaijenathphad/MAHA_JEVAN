@@ -1,0 +1,38 @@
+[
+  {
+    "id": "NOTIF-01",
+    "title": "Critical Low Fodder Stock: Tuljapur Camp",
+    "message": "Tuljapur Gau-Seva Relief Camp dry fodder stock is down to 1,100 kg (~2.1 days remaining).",
+    "severity": "CRITICAL",
+    "timestamp": "10 mins ago",
+    "read": false,
+    "targetRoute": "/fodder"
+  },
+  {
+    "id": "NOTIF-02",
+    "title": "JalDoot Tanker Delayed (+45 min)",
+    "message": "Simulated Tanker MH-25-DEMO-402 is delayed on route to Tuljapur Gau-Seva Relief Camp.",
+    "severity": "WARNING",
+    "timestamp": "22 mins ago",
+    "read": false,
+    "targetRoute": "/water"
+  },
+  {
+    "id": "NOTIF-03",
+    "title": "Overdue Grievance SLA: GRV-2026-001",
+    "message": "Fodder quality & quantity dispute by Rameshwar Patil has exceeded the illustrative 24h SLA.",
+    "severity": "CRITICAL",
+    "timestamp": "1 hour ago",
+    "read": false,
+    "targetRoute": "/grievances"
+  },
+  {
+    "id": "NOTIF-04",
+    "title": "Inspection Discrepancy Flagged (Ter Camp)",
+    "message": "Flying Squad reported 142 physical vs 158 system count (-16 variance). Review required.",
+    "severity": "WARNING",
+    "timestamp": "Yesterday",
+    "read": true,
+    "targetRoute": "/inspections"
+  }
+]

@@ -1,0 +1,94 @@
+[
+  {
+    "id": "APP-2026-001",
+    "farmerId": "FRM-01",
+    "districtId": "DIST-01",
+    "talukaId": "TAL-01",
+    "villageId": "VIL-01",
+    "preferredCampId": "CMP-01",
+    "animalCount": 3,
+    "animalIds": ["ANM-01", "ANM-02", "ANM-03"],
+    "submittedAt": "2026-10-14",
+    "status": "APPROVED",
+    "residenceVerified": true,
+    "ownershipVerified": true,
+    "history": [
+      {
+        "date": "2026-10-14",
+        "actor": "Rameshwar Patil (Demo)",
+        "role": "Farmer",
+        "action": "SUBMITTED",
+        "note": "Submitted with 3 tagged animals."
+      },
+      {
+        "date": "2026-10-15",
+        "actor": "Ajay Deshpande (Demo)",
+        "role": "Talathi",
+        "action": "APPROVED",
+        "note": "Residence and livestock ownership verified."
+      }
+    ]
+  },
+  {
+    "id": "APP-2026-002",
+    "farmerId": "FRM-05",
+    "districtId": "DIST-02",
+    "talukaId": "TAL-04",
+    "villageId": "VIL-05",
+    "preferredCampId": "CMP-04",
+    "animalCount": 1,
+    "animalIds": ["ANM-10"],
+    "submittedAt": "2026-11-28",
+    "status": "UNDER_REVIEW",
+    "residenceVerified": true,
+    "ownershipVerified": false,
+    "history": [
+      {
+        "date": "2026-11-28",
+        "actor": "Kavita Wankhade (Demo)",
+        "role": "Farmer",
+        "action": "SUBMITTED",
+        "note": "Application for 1 cow."
+      },
+      {
+        "date": "2026-11-29",
+        "actor": "Sachin Shirke (Demo)",
+        "role": "Gram Sevak",
+        "action": "UNDER_REVIEW",
+        "note": "Residence verified; awaiting livestock tag check."
+      }
+    ]
+  },
+  {
+    "id": "APP-2026-003",
+    "farmerId": "FRM-03",
+    "districtId": "DIST-01",
+    "talukaId": "TAL-02",
+    "villageId": "VIL-03",
+    "preferredCampId": "CMP-03",
+    "animalCount": 2,
+    "animalIds": ["ANM-06", "ANM-07"],
+    "submittedAt": "2026-11-26",
+    "status": "INFO_REQUESTED",
+    "reason": "Landless livestock keeper certificate placeholder requires Talathi counter-sign.",
+    "residenceVerified": true,
+    "ownershipVerified": false,
+    "eligibilityException": "Landless Livestock Keeper Exception (Demo Rule 4B)",
+    "history": [
+      {
+        "date": "2026-11-26",
+        "actor": "Balaji Shinde (Demo)",
+        "role": "Farmer",
+        "action": "SUBMITTED",
+        "note": "Applied under landless livestock category."
+      },
+      {
+        "date": "2026-11-27",
+        "actor": "Tahsildar Office (Demo)",
+        "role": "Tahsildar",
+        "action": "INFO_REQUESTED",
+        "note": "Requested Gram Sabha / Talathi attestation placeholder."
+      }
+    ]
+  }
+]

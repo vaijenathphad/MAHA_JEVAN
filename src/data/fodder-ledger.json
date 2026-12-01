@@ -1,0 +1,35 @@
+[
+  {
+    "id": "FDL-001",
+    "campId": "CMP-01",
+    "fodderType": "DRY_FODDER",
+    "action": "GOODS_RECEIPT",
+    "quantityKg": 3000,
+    "balanceAfterKg": 1500,
+    "reference": "PO-DEMO-2026-112 (Sahyadri Fodder Co-op)",
+    "actor": "Sanjay Kulkarni (Demo)",
+    "timestamp": "2026-11-28T10:15:00Z"
+  },
+  {
+    "id": "FDL-002",
+    "campId": "CMP-01",
+    "fodderType": "DRY_FODDER",
+    "action": "ISSUE",
+    "quantityKg": 400,
+    "balanceAfterKg": 1100,
+    "reference": "Daily Ration Batch #2026-12-01-AM",
+    "actor": "Sanjay Kulkarni (Demo)",
+    "timestamp": "2026-12-01T08:30:00Z"
+  },
+  {
+    "id": "FDL-003",
+    "campId": "CMP-02",
+    "fodderType": "DRY_FODDER",
+    "action": "GOODS_RECEIPT",
+    "quantityKg": 2500,
+    "balanceAfterKg": 5400,
+    "reference": "PO-DEMO-2026-118",
+    "actor": "Mahesh Kale (Demo)",
+    "timestamp": "2026-11-30T14:20:00Z"
+  }
+]

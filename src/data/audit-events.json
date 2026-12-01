@@ -1,0 +1,42 @@
+[
+  {
+    "id": "AUD-001",
+    "timestamp": "2026-12-01 08:30",
+    "actor": "Sanjay Kulkarni (Demo)",
+    "role": "Camp Operator",
+    "module": "Fodder Inventory",
+    "action": "ISSUE_FODDER",
+    "entityId": "CMP-01",
+    "summary": "Issued 400 kg dry fodder for morning ration batch; remaining 1,100 kg."
+  },
+  {
+    "id": "AUD-002",
+    "timestamp": "2026-11-30 17:15",
+    "actor": "Vikram Rathod (Demo)",
+    "role": "Flying Squad / Inspector",
+    "module": "Field Inspection",
+    "action": "SUBMIT_BLIND_COUNT",
+    "entityId": "INSP-2026-01",
+    "summary": "Recorded independent physical count 142 vs system expected 158 at Ter Camp."
+  },
+  {
+    "id": "AUD-003",
+    "timestamp": "2026-11-29 09:05",
+    "actor": "Rameshwar Patil (Demo)",
+    "role": "Farmer",
+    "module": "Grievances",
+    "action": "LINK_DISPUTE_COMPLAINT",
+    "entityId": "GRV-2026-001",
+    "summary": "Created fodder dispute grievance linked to distribution FDS-001."
+  },
+  {
+    "id": "AUD-004",
+    "timestamp": "2026-11-24 16:20",
+    "actor": "Payment Operator Desk (Demo)",
+    "role": "Payment Operator",
+    "module": "Claims & Finance",
+    "action": "MOCK_PAYMENT_DISBURSED",
+    "entityId": "CLM-2026-102",
+    "summary": "Recorded simulated mock payment ₹1,04,500.00 (MOCK-PFMS-2026-88412)."
+  }
+]

@@ -1,0 +1,63 @@
+[
+  {
+    "id": "TRP-2026-101",
+    "campId": "CMP-01",
+    "districtId": "DIST-01",
+    "tankerId": "TNK-01",
+    "sourceName": "Sina Kolegaon Demo Filling Station",
+    "requestedLitres": 12000,
+    "dispatchedLitres": 12000,
+    "status": "DISPATCHED",
+    "scheduledEta": "10:15 AM (Delayed +45 min)",
+    "isDelayed": true,
+    "progressPct": 62,
+    "farmerAdequacyFeedback": "PENDING",
+    "createdAt": "2026-12-01T07:30:00Z"
+  },
+  {
+    "id": "TRP-2026-102",
+    "campId": "CMP-02",
+    "districtId": "DIST-01",
+    "tankerId": "TNK-02",
+    "sourceName": "Bori Dam Demo Water Point",
+    "requestedLitres": 10000,
+    "dispatchedLitres": 10000,
+    "actualDeliveredLitres": 9850,
+    "status": "RECEIPT_VERIFIED",
+    "scheduledEta": "08:30 AM",
+    "isDelayed": false,
+    "progressPct": 100,
+    "qualityPassed": true,
+    "farmerAdequacyFeedback": "ADEQUATE",
+    "createdAt": "2026-12-01T06:00:00Z"
+  },
+  {
+    "id": "TRP-2026-103",
+    "campId": "CMP-04",
+    "districtId": "DIST-02",
+    "tankerId": "TNK-03",
+    "sourceName": "Upper Wardha Demo Intake",
+    "requestedLitres": 15000,
+    "dispatchedLitres": 15000,
+    "status": "ARRIVED",
+    "scheduledEta": "10:45 AM",
+    "isDelayed": false,
+    "progressPct": 100,
+    "farmerAdequacyFeedback": "PENDING",
+    "createdAt": "2026-12-01T08:15:00Z"
+  },
+  {
+    "id": "TRP-2026-104",
+    "campId": "CMP-03",
+    "districtId": "DIST-01",
+    "sourceName": "Ter Percolation Tank Demo Source",
+    "requestedLitres": 12000,
+    "dispatchedLitres": 0,
+    "status": "APPROVED",
+    "scheduledEta": "01:30 PM",
+    "isDelayed": false,
+    "progressPct": 0,
+    "farmerAdequacyFeedback": "PENDING",
+    "createdAt": "2026-12-01T09:10:00Z"
+  }
+]

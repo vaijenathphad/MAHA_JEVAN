@@ -1,0 +1,28 @@
+[
+  {
+    "id": "POL-01",
+    "version": "POL-2026-v1.0",
+    "effectiveFrom": "2026-10-01",
+    "largeAnimalDryFodderKgPerDay": 12,
+    "calfDryFodderKgPerDay": 6,
+    "largeAnimalRatePaisePerDay": 9000,
+    "calfRatePaisePerDay": 4500,
+    "lowStockThresholdDays": 3,
+    "grievanceSlaHours": 48,
+    "updatedBy": "Policy Admin (Demo)",
+    "note": "Initial drought relief illustrative demo configuration."
+  },
+  {
+    "id": "POL-02",
+    "version": "POL-2026-v1.1",
+    "effectiveFrom": "2026-11-01",
+    "largeAnimalDryFodderKgPerDay": 15,
+    "calfDryFodderKgPerDay": 7,
+    "largeAnimalRatePaisePerDay": 10000,
+    "calfRatePaisePerDay": 5000,
+    "lowStockThresholdDays": 3,
+    "grievanceSlaHours": 24,
+    "updatedBy": "Policy Admin (Demo)",
+    "note": "Current active illustrative ration & claim rates (Demo Only)."
+  }
+]

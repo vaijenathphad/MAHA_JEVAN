@@ -1,0 +1,72 @@
+[
+  {
+    "id": "FRM-01",
+    "name": "Rameshwar Patil (Demo)",
+    "marathiName": "रामेश्वर पाटील (डेमो)",
+    "maskedIdRef": "DEMO-ID-XXXX-4812",
+    "phoneMasked": "+91-98XXX-XX210",
+    "districtId": "DIST-01",
+    "talukaId": "TAL-01",
+    "villageId": "VIL-01",
+    "landHoldingAcres": 2.4,
+    "householdSize": 5,
+    "category": "SMALL_MARGINAL",
+    "kycDemoStatus": "VERIFIED_DEMO"
+  },
+  {
+    "id": "FRM-02",
+    "name": "Sunita Deshmukh (Demo)",
+    "marathiName": "सुनीता देशमुख (डेमो)",
+    "maskedIdRef": "DEMO-ID-XXXX-7391",
+    "phoneMasked": "+91-97XXX-XX104",
+    "districtId": "DIST-01",
+    "talukaId": "TAL-01",
+    "villageId": "VIL-02",
+    "landHoldingAcres": 1.8,
+    "householdSize": 4,
+    "category": "SMALL_MARGINAL",
+    "kycDemoStatus": "VERIFIED_DEMO"
+  },
+  {
+    "id": "FRM-03",
+    "name": "Balaji Shinde (Demo)",
+    "marathiName": "बालाजी शिंदे (डेमो)",
+    "maskedIdRef": "DEMO-ID-XXXX-1920",
+    "phoneMasked": "+91-94XXX-XX882",
+    "districtId": "DIST-01",
+    "talukaId": "TAL-02",
+    "villageId": "VIL-03",
+    "landHoldingAcres": 0,
+    "householdSize": 4,
+    "category": "LANDLESS_LIVESTOCK",
+    "kycDemoStatus": "VERIFIED_DEMO"
+  },
+  {
+    "id": "FRM-04",
+    "name": "Vilasrao Gawande (Demo)",
+    "marathiName": "विलासराव गावंडे (डेमो)",
+    "maskedIdRef": "DEMO-ID-XXXX-5503",
+    "phoneMasked": "+91-99XXX-XX419",
+    "districtId": "DIST-02",
+    "talukaId": "TAL-03",
+    "villageId": "VIL-04",
+    "landHoldingAcres": 4.2,
+    "householdSize": 6,
+    "category": "MEDIUM",
+    "kycDemoStatus": "VERIFIED_DEMO"
+  },
+  {
+    "id": "FRM-05",
+    "name": "Kavita Wankhade (Demo)",
+    "marathiName": "कविता वानखडे (डेमो)",
+    "maskedIdRef": "DEMO-ID-XXXX-6648",
+    "phoneMasked": "+91-96XXX-XX771",
+    "districtId": "DIST-02",
+    "talukaId": "TAL-04",
+    "villageId": "VIL-05",
+    "landHoldingAcres": 1.5,
+    "householdSize": 3,
+    "category": "SMALL_MARGINAL",
+    "kycDemoStatus": "PENDING_REVIEW"
+  }
+]

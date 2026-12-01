@@ -1,0 +1,76 @@
+[
+  {
+    "id": "ATT-001",
+    "date": "2026-12-01",
+    "session": "MORNING",
+    "campId": "CMP-01",
+    "animalId": "ANM-01",
+    "farmerId": "FRM-01",
+    "method": "QR_SIMULATION",
+    "status": "VERIFIED",
+    "recordedBy": "Sanjay Kulkarni (Demo)",
+    "recordedAt": "08:15 AM"
+  },
+  {
+    "id": "ATT-002",
+    "date": "2026-12-01",
+    "session": "MORNING",
+    "campId": "CMP-01",
+    "animalId": "ANM-02",
+    "farmerId": "FRM-01",
+    "method": "QR_SIMULATION",
+    "status": "VERIFIED",
+    "recordedBy": "Sanjay Kulkarni (Demo)",
+    "recordedAt": "08:17 AM"
+  },
+  {
+    "id": "ATT-003",
+    "date": "2026-12-01",
+    "session": "MORNING",
+    "campId": "CMP-01",
+    "animalId": "ANM-03",
+    "farmerId": "FRM-01",
+    "method": "MANUAL",
+    "status": "PRESENT",
+    "recordedBy": "Sanjay Kulkarni (Demo)",
+    "recordedAt": "10:42 AM",
+    "lateFlag": true
+  },
+  {
+    "id": "ATT-004",
+    "date": "2026-12-01",
+    "session": "MORNING",
+    "campId": "CMP-02",
+    "animalId": "ANM-04",
+    "farmerId": "FRM-02",
+    "method": "QR_SIMULATION",
+    "status": "VERIFIED",
+    "recordedBy": "Mahesh Kale (Demo)",
+    "recordedAt": "08:05 AM"
+  },
+  {
+    "id": "ATT-005",
+    "date": "2026-12-01",
+    "session": "MORNING",
+    "campId": "CMP-03",
+    "animalId": "ANM-06",
+    "farmerId": "FRM-03",
+    "method": "MANUAL",
+    "status": "CORRECTION_REQUESTED",
+    "recordedBy": "Nitin Suryawanshi (Demo)",
+    "recordedAt": "09:30 AM",
+    "correctionReason": "Tag barcode smudged; manual verification requested"
+  },
+  {
+    "id": "ATT-006",
+    "date": "2026-12-01",
+    "session": "MORNING",
+    "campId": "CMP-04",
+    "animalId": "ANM-08",
+    "farmerId": "FRM-04",
+    "method": "QR_SIMULATION",
+    "status": "VERIFIED",
+    "recordedBy": "Dinesh Thakare (Demo)",
+    "recordedAt": "07:55 AM"
+  }
+]

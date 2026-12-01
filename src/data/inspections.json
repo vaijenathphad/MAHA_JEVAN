@@ -1,0 +1,52 @@
+[
+  {
+    "id": "INSP-2026-01",
+    "campId": "CMP-03",
+    "districtId": "DIST-01",
+    "inspectorName": "Flying Squad Unit-02 (Vikram Rathod - Demo)",
+    "scheduledDate": "2026-11-30",
+    "status": "FOLLOW_UP_REQUIRED",
+    "independentPhysicalCount": 142,
+    "systemExpectedCount": 158,
+    "countSubmitted": true,
+    "fodderStockVerifiedOk": true,
+    "waterSupplyVerifiedOk": true,
+    "cctvOperational": true,
+    "discrepancyNote": "Independent physical headcount (142) differs from system active count (158) by 16 animals. Camp operator cited temporary grazing/vet movement; verification checklist initiated.",
+    "recommendation": "Reconcile evening attendance register & verify 16 absent tags within 48 hours.",
+    "amendments": [
+      {
+        "date": "2026-11-30 17:15",
+        "note": "Initial discrepancy report filed after blind count submission.",
+        "actor": "Vikram Rathod (Demo)"
+      }
+    ]
+  },
+  {
+    "id": "INSP-2026-02",
+    "campId": "CMP-01",
+    "districtId": "DIST-01",
+    "inspectorName": "Flying Squad Unit-01 (Meenakshi Sawant - Demo)",
+    "scheduledDate": "2026-12-01",
+    "status": "IN_PROGRESS",
+    "systemExpectedCount": 94,
+    "countSubmitted": false,
+    "amendments": []
+  },
+  {
+    "id": "INSP-2026-03",
+    "campId": "CMP-04",
+    "districtId": "DIST-02",
+    "inspectorName": "Flying Squad Unit-03 (Sandeep Bhosale - Demo)",
+    "scheduledDate": "2026-11-29",
+    "status": "CLOSED",
+    "independentPhysicalCount": 88,
+    "systemExpectedCount": 88,
+    "countSubmitted": true,
+    "fodderStockVerifiedOk": true,
+    "waterSupplyVerifiedOk": true,
+    "cctvOperational": true,
+    "recommendation": "All parameters satisfactory.",
+    "amendments": []
+  }
+]

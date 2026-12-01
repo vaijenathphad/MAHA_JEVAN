@@ -1,0 +1,7 @@
+[
+  { "id": "VIL-01", "talukaId": "TAL-01", "districtId": "DIST-01", "name": "Sindphal-Demo", "marathiName": "सिंदफळ-डेमो" },
+  { "id": "VIL-02", "talukaId": "TAL-01", "districtId": "DIST-01", "name": "Naldurg-Demo", "marathiName": "नळदुर्ग-डेमो" },
+  { "id": "VIL-03", "talukaId": "TAL-02", "districtId": "DIST-01", "name": "Ter-Demo", "marathiName": "तेर-डेमो" },
+  { "id": "VIL-04", "talukaId": "TAL-03", "districtId": "DIST-02", "name": "Hiwarkhed-Demo", "marathiName": "हिवरखेड-डेमो" },
+  { "id": "VIL-05", "talukaId": "TAL-04", "districtId": "DIST-02", "name": "Paratwada-Demo", "marathiName": "परतवाडा-डेमो" }
+]

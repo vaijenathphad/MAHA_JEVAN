@@ -1,0 +1,26 @@
+[
+  {
+    "id": "TNK-01",
+    "vehicleNumber": "MH-25-DEMO-402",
+    "capacityLitres": 12000,
+    "supplierName": "JalDoot Marathwada Logistics (Demo)",
+    "driverName": "Ganesh Mane (Demo)",
+    "status": "ON_TRIP"
+  },
+  {
+    "id": "TNK-02",
+    "vehicleNumber": "MH-25-DEMO-118",
+    "capacityLitres": 10000,
+    "supplierName": "JalDoot Marathwada Logistics (Demo)",
+    "driverName": "Santosh Chavan (Demo)",
+    "status": "AVAILABLE"
+  },
+  {
+    "id": "TNK-03",
+    "vehicleNumber": "MH-27-DEMO-305",
+    "capacityLitres": 15000,
+    "supplierName": "Vidarbha Water Carriers (Demo)",
+    "driverName": "Raju Tayde (Demo)",
+    "status": "ON_TRIP"
+  }
+]

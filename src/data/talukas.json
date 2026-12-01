@@ -1,0 +1,6 @@
+[
+  { "id": "TAL-01", "districtId": "DIST-01", "name": "Tuljapur-Demo", "marathiName": "तुळजापूर-डेमो" },
+  { "id": "TAL-02", "districtId": "DIST-01", "name": "Dharashiv-Rural-Demo", "marathiName": "धाराशिव ग्रामीण-डेमो" },
+  { "id": "TAL-03", "districtId": "DIST-02", "name": "Morshi-Demo", "marathiName": "मोर्शी-डेमो" },
+  { "id": "TAL-04", "districtId": "DIST-02", "name": "Achalpur-Demo", "marathiName": "अचलपूर-डेमो" }
+]

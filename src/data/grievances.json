@@ -1,0 +1,92 @@
+[
+  {
+    "id": "GRV-2026-001",
+    "farmerId": "FRM-01",
+    "campId": "CMP-01",
+    "districtId": "DIST-01",
+    "category": "FODDER_QUALITY",
+    "severity": "CRITICAL",
+    "status": "IN_PROGRESS",
+    "title": "Shortage & dampness in morning dry fodder issue",
+    "description": "Received 22 kg instead of entitled 35 kg for 3 animals; bottom bundle had moisture.",
+    "marathiNote": "सकाळच्या चाऱ्यात १३ किलो घट व खालची पेंडी ओलसर आढळली.",
+    "voiceNoteDemoRef": "DEMO-VOICE-001.ogg (Simulated 18s Marathi audio)",
+    "assignedTo": "Prakash Jadhav (Camp Supervisor)",
+    "slaDueDate": "2026-11-30",
+    "isOverdue": true,
+    "createdAt": "2026-11-29T09:00:00Z",
+    "linkedDistributionId": "FDS-001",
+    "timeline": [
+      {
+        "date": "2026-11-29 09:00",
+        "status": "SUBMITTED",
+        "note": "Submitted by Rameshwar Patil via Farmer Portal",
+        "actor": "Rameshwar Patil (Demo)"
+      },
+      {
+        "date": "2026-11-29 11:30",
+        "status": "ASSIGNED",
+        "note": "Assigned to Camp Supervisor for stock & weighbridge check",
+        "actor": "Tahsildar Desk (Demo)"
+      },
+      {
+        "date": "2026-11-30 10:00",
+        "status": "IN_PROGRESS",
+        "note": "Replacement dry fodder batch requested from Taluka depot",
+        "actor": "Prakash Jadhav (Demo)"
+      }
+    ]
+  },
+  {
+    "id": "GRV-2026-002",
+    "farmerId": "FRM-02",
+    "campId": "CMP-02",
+    "districtId": "DIST-01",
+    "category": "VETERINARY_CARE",
+    "severity": "HIGH",
+    "status": "RESOLVED",
+    "title": "Hoof injury dressing needed for Khillari bullock",
+    "description": "Requested immediate vet inspection for bullock #990011223305.",
+    "assignedTo": "Dr. Snehal More (Demo)",
+    "slaDueDate": "2026-12-01",
+    "isOverdue": false,
+    "createdAt": "2026-11-28T14:00:00Z",
+    "resolutionNotes": "Animal examined, dressed, and moved to isolation bay for 5 days.",
+    "timeline": [
+      {
+        "date": "2026-11-28 14:00",
+        "status": "SUBMITTED",
+        "note": "Complaint logged by Sunita Deshmukh",
+        "actor": "Sunita Deshmukh (Demo)"
+      },
+      {
+        "date": "2026-11-28 16:45",
+        "status": "RESOLVED",
+        "note": "Treatment completed by LDO",
+        "actor": "Dr. Snehal More (Demo)"
+      }
+    ]
+  },
+  {
+    "id": "GRV-2026-003",
+    "farmerId": "FRM-04",
+    "campId": "CMP-04",
+    "districtId": "DIST-02",
+    "category": "WATER_SHORTAGE",
+    "severity": "MEDIUM",
+    "status": "SUBMITTED",
+    "title": "Afternoon water trough refill delayed",
+    "description": "North shed trough water level low since 2 PM.",
+    "slaDueDate": "2026-12-02",
+    "isOverdue": false,
+    "createdAt": "2026-12-01T08:40:00Z",
+    "timeline": [
+      {
+        "date": "2026-12-01 08:40",
+        "status": "SUBMITTED",
+        "note": "Submitted via Farmer Portal",
+        "actor": "Vilasrao Gawande (Demo)"
+      }
+    ]
+  }
+]
